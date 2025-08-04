@@ -1,0 +1,15 @@
+*.jpg
+*.pt
+*.csv
+*.pyc
+*.pb
+*.pth
+*.png
+*.log
+*.avi
+*.ckpt
+*.mp4
+*.bak
+
+test/
+test_onsite/
